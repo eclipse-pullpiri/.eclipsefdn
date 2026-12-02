@@ -68,6 +68,29 @@ orgs.newOrg('automotive.pullpiri', 'eclipse-pullpiri') {
         },
       ],
     },
+    orgs.newRepo('pullpiri-examples') {
+      description: "Explore and demo a variety of Pullpiri use cases through practical examples.",
+      topics+: [
+        "pullpiri",
+        "automotive",
+        "examples",
+        "orchestration"
+      ],
+      allow_merge_commit: true,
+      allow_update_branch: false,
+      delete_branch_on_merge: false,
+      has_discussions: true,
+      has_issues: true,
+      has_projects: false,
+      has_wiki: false,
+      web_commit_signoff_required: false,
+      branch_protection_rules: [
+        orgs.newBranchProtectionRule('main') {
+          required_approving_review_count: 1,
+          requires_conversation_resolution: true,
+        },
+      ],
+    },
      orgs.newRepo('vel') {
       description: "The Vehicle Evidence Layer supplies the necessary evidence to OEM layers for managing OEM decisions.",
       topics+: [
