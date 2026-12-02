@@ -69,7 +69,7 @@ orgs.newOrg('automotive.pullpiri', 'eclipse-pullpiri') {
       ],
     },
     orgs.newRepo('pullpiri-examples') {
-      description: "The Pullpiri Dashboard is a UI interface for Pullpiri project.",
+      description: "Explore and demo a variety of Pullpiri use cases through practical examples.",
       topics+: [
         "pullpiri",
         "automotive",
