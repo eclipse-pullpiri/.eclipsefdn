@@ -34,6 +34,10 @@ orgs.newOrg('automotive.pullpiri', 'eclipse-pullpiri') {
         orgs.newBranchProtectionRule('main') {
           required_approving_review_count: 1,
           requires_conversation_resolution: true,
+          allows_force_pushes: true,
+          bypass_force_push_allowances+: [
+            "@leeeunkoo"
+          ],
         },
       ],
       environments: [
